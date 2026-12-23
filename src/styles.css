@@ -237,6 +237,7 @@ footer {
   .tasks p {
     flex-direction: column;
   }
+}
 
 /* CYGNI MOBILE RESPONSIVE V2 */
 
@@ -282,5 +283,5 @@ footer {
     max-width: 100%;
   }
 }
-}
+
 
