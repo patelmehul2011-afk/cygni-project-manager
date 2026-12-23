@@ -237,4 +237,49 @@ footer {
   .tasks p {
     flex-direction: column;
   }
+
+/* CYGNI MOBILE RESPONSIVE V2 */
+
+@media (max-width: 640px) {
+
+  #root > div > div > nav {
+    width: 100% !important;
+    flex-direction: row !important;
+    overflow-x: auto !important;
+    padding: 10px !important;
+    gap: 7px !important;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+
+  #root > div > div > nav button {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 12px;
+    padding: 11px !important;
+  }
+
+  #root > div > div > main {
+    width: 100%;
+    min-width: 0 !important;
+    padding: 14px !important;
+  }
+
+  #root > header {
+    padding: 13px !important;
+  }
+
+  #root > div > div > main > h2 {
+    font-size: 21px;
+  }
+
+  #root > div > div > main > section {
+    width: 100%;
+  }
+
+  input {
+    max-width: 100%;
+  }
 }
+
